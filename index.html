@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Christmas Message for Kuya DJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<!-- Shared Christmas artwork (bow, ornaments, pine, holly, berries, gold stars) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9303d"/><stop offset="1" stop-color="#8c0c17"/></linearGradient>
+<linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ecd079"/><stop offset="1" stop-color="#b48a2c"/></linearGradient>
+<g id="loopL"><path d="M120 80C96 16 14 6 12 56 10 98 74 102 120 80Z" fill="url(#rg)" stroke="#7a0a14" stroke-width="2"/><path d="M110 76C88 38 42 28 30 54" fill="none" stroke="#f08a92" stroke-width="3" opacity=".5"/></g>
+<g id="loopR"><use href="#loopL" transform="translate(240 0) scale(-1 1)"/></g>
+<g id="tails"><path d="M110 84L66 152 90 146 102 158 128 96Z" fill="url(#rg)" stroke="#7a0a14" stroke-width="2"/><path d="M130 84L174 152 150 146 138 158 112 96Z" fill="url(#rg)" stroke="#7a0a14" stroke-width="2"/></g>
+<g id="knot"><rect x="100" y="62" width="40" height="36" rx="9" fill="url(#rg)" stroke="#7a0a14" stroke-width="2"/><path d="M108 70V90" stroke="#f08a92" stroke-width="3" opacity=".5"/></g>
+<g id="bow"><use href="#tails"/><use href="#loopL"/><use href="#loopR"/><use href="#knot"/></g>
+<symbol id="ball" viewBox="0 0 60 74"><rect x="23" y="0" width="14" height="10" rx="2" fill="url(#gg)"/><circle cx="30" cy="44" r="28" fill="currentColor" stroke="#b48a2c" stroke-opacity=".6"/><path d="M4 44Q30 56 56 44" fill="none" stroke="url(#gg)" stroke-width="4"/><ellipse cx="20" cy="30" rx="6" ry="10" fill="#fff" opacity=".35" transform="rotate(25 20 30)"/></symbol>
+<path id="lf" d="M0 0C7-9 6-26 0-40 -6-26-7-9 0 0Z"/>
+<path id="hl" d="M0 0C4-8 10-8 12-12 16-8 20-14 24-10 26-6 32-8 40 0 32 8 26 6 24 10 20 14 16 8 12 12 10 8 4 8 0 0Z"/>
+<g id="ber" fill="#c8202e"><circle cx="0" cy="0" r="6"/><circle cx="11" cy="5" r="6"/><circle cx="4" cy="12" r="6"/><circle cx="-2" cy="-2" r="1.6" fill="#fff" opacity=".6"/><circle cx="9" cy="3" r="1.6" fill="#fff" opacity=".6"/><circle cx="2" cy="10" r="1.6" fill="#fff" opacity=".6"/></g>
+<g id="pine"><path d="M0 0C60-6 140-4 230 6" fill="none" stroke="#5b3a1e" stroke-width="3"/>
+<g fill="#255c3a"><use href="#lf" transform="translate(30 -4)rotate(40)"/><use href="#lf" transform="translate(30 -4)rotate(140)"/><use href="#lf" transform="translate(65 -2)rotate(40)"/><use href="#lf" transform="translate(65 -2)rotate(140)"/><use href="#lf" transform="translate(100 0)rotate(40)"/><use href="#lf" transform="translate(100 0)rotate(140)"/></g>
+<g fill="#2f7048"><use href="#lf" transform="translate(135 1)rotate(40)"/><use href="#lf" transform="translate(135 1)rotate(140)"/><use href="#lf" transform="translate(170 2)rotate(40)"/><use href="#lf" transform="translate(170 2)rotate(140)"/><use href="#lf" transform="translate(205 3)rotate(40)"/><use href="#lf" transform="translate(205 3)rotate(140)"/><use href="#lf" transform="translate(228 6)rotate(90)"/></g></g>
+<g id="swag"><use href="#pine"/><use href="#pine" transform="translate(0 6)rotate(28)scale(.8)"/><use href="#hl" transform="translate(120 4)rotate(30)" fill="#1b5230"/><use href="#hl" transform="translate(112 6)rotate(85)" fill="#2c6b43"/><use href="#hl" transform="translate(112 6)rotate(-15)" fill="#2c6b43"/><use href="#ber" transform="translate(116 8)"/></g>
+<symbol id="fl" viewBox="-10 -10 20 20"><path d="M0-9V9M-7.8-4.5L7.8 4.5M-7.8 4.5L7.8-4.5M-2-7L0-5 2-7M-2 7L0 5 2 7" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></symbol>
+<symbol id="st" viewBox="-10 -10 20 20"><path d="M0-10Q1-1 10 0 1 1 0 10-1 1-10 0-1-1 0-10Z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<!-- OPENING RIBBON -->
+<section id="intro">
+  <div class="hangs"></div>
+  <h1 class="sc">A Little Christmas Message for You.</h1>
+  <div class="rw">
+    <div class="band l"></div><div class="band r"></div>
+    <button id="rb" aria-label="Tap the ribbon to open your Christmas card">
+      <svg viewBox="0 0 240 160"><use class="ta" href="#tails"/><use class="ll" href="#loopL"/><use class="lr" href="#loopR"/><use class="kn" href="#knot"/></svg>
+    </button>
+  </div>
+  <p class="hint">Tap the ribbon to open</p>
+</section>
+
+<main id="card">
+
+  <!-- PAGE 1: MERRY CHRISTMAS -->
+  <section class="page" id="greeting">
+    <div class="hangs"></div>
+    <div class="in rv">
+      <h2 class="sc big">Merry Christmas!</h2>
+      <div class="dv">✦</div>
+      <p class="cap">December 29–30, 2026</p>
+      <p class="sc h3">Suan Family</p>
+      <p class="txt">May this Christmas wrap your home in warmth, laughter, and love. We are grateful for every blessing this year has brought, most of all the gift of family. As we gather to celebrate, our hearts are full of joy, and we are sharing the spirit of togetherness and giving with you, wherever you are.</p>
+      <a class="arr" href="#cover" aria-label="Scroll down">⌄</a>
+    </div>
+  </section>
+
+  <!-- PAGE 2: CELEBRATION COVER -->
+  <section class="page cover" id="cover">
+    <div class="hangs"></div>
+    <div class="in rv">
+      <svg class="bow" viewBox="0 0 240 160"><use href="#bow"/></svg>
+      <h2 class="ttl">Suan Christmas Party</h2>
+      <p class="cap rd">Let's celebrate the season together</p>
+      <div class="dv">✦</div>
+      <p class="cap">December 29–30, 2026</p>
+    </div>
+  </section>
+
+  <!-- PAGE 3: LETTER -->
+  <section class="page" id="letter">
+    <div class="in">
+      <article class="letter rv">
+        <p>Dear Kuya DJ,</p>
+        <p>Warm greetings!</p>
+        <p>In celebration of this joyful Christmas season, we are organizing a Christmas Family Party on December 29–30, 2026.</p>
+        <p>In line with this, we would like to humbly ask for your kind support through any cash contribution to help make our celebration more meaningful and memorable. Any amount or contribution will be greatly appreciated.</p>
+        <p>Thank you so much for your kindness and generosity. May God bless you abundantly, and may you have a Merry Christmas and a prosperous New Year!</p>
+        <p class="sig">Respectfully yours,<br><span class="sc">Suan Family</span></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PAGE 4: CHRISTMAS MEMORIES (12 PHOTOS) -->
+  <section class="page" id="memories">
+    <div class="in wide">
+      <h2 class="sc h2 rv">Christmas Memories</h2>
+      <div class="dv rv">✦</div>
+      <div class="gal">
+        <figure class="ph rv"><img src="images/photo1.jpg" alt="Family Christmas memory 1" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo2.jpg" alt="Family Christmas memory 2" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo3.jpg" alt="Family Christmas memory 3" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo4.jpg" alt="Family Christmas memory 4" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo5.jpg" alt="Family Christmas memory 5" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo6.jpg" alt="Family Christmas memory 6" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo7.jpg" alt="Family Christmas memory 7" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo8.jpg" alt="Family Christmas memory 8" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo9.jpg" alt="Family Christmas memory 9" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo10.jpg" alt="Family Christmas memory 10" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo11.jpg" alt="Family Christmas memory 11" loading="lazy"></figure>
+        <figure class="ph rv"><img src="images/photo12.jpg" alt="Family Christmas memory 12" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLESSING MESSAGE -->
+  <section class="page short" id="blessing">
+    <div class="in rv">
+      <p class="cap rd big-cap">Scroll down to send your Christmas blessing</p>
+      <div class="dv">✦</div>
+      <p class="txt">If you wish to share a little Christmas blessing with our family, you may send any amount through GCash using the number or QR code below. Your kindness and generosity would mean so much to us, and we would be truly grateful for whatever you choose to give.</p>
+      <a class="arr" href="#gcash" aria-label="Scroll down">⌄</a>
+    </div>
+  </section>
+
+  <!-- GCASH -->
+  <section class="page" id="gcash">
+    <div class="hangs"></div>
+    <div class="in rv">
+      <div class="gcb">
+        <p class="lab">GCASH NUMBER</p>
+        <p class="num" id="num">09923944129</p>
+        <button class="btn" id="copy" type="button">COPY GCASH NUMBER</button>
+        <p class="cm" id="cmsg" role="status" aria-live="polite"></p>
+        <div class="dv">✦</div>
+        <p class="lab">GCASH QR CODE</p>
+        <div class="qr"><img src="images/gcash-qr.png" alt="GCash QR code"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL THANK YOU -->
+  <section class="page" id="thanks">
+    <div class="hangs"></div>
+    <div class="in rv">
+      <div id="tb"><svg class="bow" viewBox="0 0 240 160"><use href="#bow"/></svg></div>
+      <h2 class="sc h2">Thank You</h2>
+      <div class="dv">✦</div>
+      <p class="txt">From the bottom of our hearts, thank you for being part of our family's Christmas celebration, even from afar. Your kindness, love, and generosity will always be appreciated. Distance may keep us apart, but the love we share as a family will always bring us together.</p>
+      <p class="txt">May your Christmas be filled with peace, happiness, good health, and countless blessings. Wishing you and your family a wonderful Christmas and a prosperous New Year!</p>
+      <p class="sc h3 love">With love and gratitude,</p>
+      <p class="ttl fam">SUAN FAMILY</p>
+    </div>
+  </section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
